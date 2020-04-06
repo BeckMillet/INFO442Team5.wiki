@@ -13,7 +13,7 @@ Clarifying or instructive criticism is welcomed when delivered with respect and 
 
 ## Nonviolent Conflict Resolution
 Compassionate communication and listening with empathy.
-We are responsible for our intentions, our words. and our actions
+We are responsible for our intentions, our words, and our actions.
 ### Basics of NVC:
 * We are communicating with compassion both with ourselves and with others
 * We are listening to other people with empathy and trying to understand their feelings and needs
