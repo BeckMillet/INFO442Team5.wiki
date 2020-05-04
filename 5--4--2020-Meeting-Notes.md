@@ -9,6 +9,7 @@ Attendee: Everyone except Angela
 * Submit Plan.md (Thoa)
 * Update stub files to include functions and resubmit Homework 4. (Beck) 
 * Make changes in the design spec for Homework 2 and resubmit with comments. (Shannon)
+* Entire team attend the React refresher by the professor on Wednesday. Meeting moved to 4 pm for labs and other activities.
 
 
 ## Key Insights:
