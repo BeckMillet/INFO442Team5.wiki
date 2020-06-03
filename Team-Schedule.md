@@ -7,6 +7,7 @@
 | 5    | April 27 | 10:30 - 11:30 AM | HW4: Architecture |
 | 6    | May 4    | 10:30 - 11:30 AM | HW5: Plan         |
 | 7    | May 11   | 10:30 - 11:30 AM | HW6: Release 1    |
-| 8    | May 18   | 10:30 - 11:30 AM |                   |
-| 9    | May 25   | 10:30 - 11:30 AM |                   |
-| 10   | June 1   | 10:30 - 11:30 AM |                   |
+| 8    | May 18   | 10:30 - 11:30 AM | HW6: Release 1    |
+| 9    | May 27   | 10:30 - 11:30 AM | HW6: Release 1    |
+| 10   | June 1   | 10:30 - 11:30 AM | HW6: Release 1    |
+| 11   | June 8   | 10:30 - 11:30 AM | HW8: Triage       |
